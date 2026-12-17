@@ -1,0 +1,5 @@
+/home/mintuserbase/RTOS-2026/labs/lab4/FUSE_Factory/build/CMakeFiles/fuse_factory.dir
+/home/mintuserbase/RTOS-2026/labs/lab4/FUSE_Factory/build/CMakeFiles/test_model.dir
+/home/mintuserbase/RTOS-2026/labs/lab4/FUSE_Factory/build/CMakeFiles/test_config.dir
+/home/mintuserbase/RTOS-2026/labs/lab4/FUSE_Factory/build/CMakeFiles/edit_cache.dir
+/home/mintuserbase/RTOS-2026/labs/lab4/FUSE_Factory/build/CMakeFiles/rebuild_cache.dir
