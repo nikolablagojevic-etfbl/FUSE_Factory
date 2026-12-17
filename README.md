@@ -283,3 +283,6 @@ access rights for all three roles, `mkdir`/`touch`/`rm`/`rmdir`, the state trans
 and refused commands, the changing values while `running` (velocity and acceleration
 never negative), the values after `stop`, refused writes of wrong types, `chmod` and
 `chown`, and a clean exit after unmount while a motor is still running.
+
+## Future considerations
+The current version of the project (version 1.0.0) does not save changes made in the virtual filesystem. Namely, a user may be able to add a new controller/motor by creating a new directory using the mkdir function and may add new parameters as files using the touch functionality in the terminal. However, when unmounting, the changes made do not persist. A future improvement should consider mirroring the changes made within the FUSE filesystem back into the XML file so the new state is saved.
